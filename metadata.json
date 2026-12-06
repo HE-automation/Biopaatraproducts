@@ -1,0 +1,6 @@
+{
+  "name": "securify",
+  "description": "Full-screen hero section for data-security SaaS landing page securify with looping video background and staggered typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

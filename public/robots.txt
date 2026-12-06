@@ -1,0 +1,8 @@
+# BioPaatra Products — Search Crawler Rules
+# Replace YOURDOMAIN.TLD with your purchased GoDaddy custom domain before launch.
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.YOURDOMAIN.TLD/sitemap.xml

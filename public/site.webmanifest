@@ -1,0 +1,17 @@
+{
+  "name": "BioPaatra Products",
+  "short_name": "BioPaatra",
+  "description": "BioPaatra Products — Packaging a greener tomorrow.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F1E8",
+  "theme_color": "#294B37",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

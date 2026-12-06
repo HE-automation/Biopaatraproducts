@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #F4F1E8;
+  --color-cream: #E9E7DC;
+  --color-forest: #294B37;
+  --color-forest-deep: #1E3829;
+  --color-ink: #20231D;
+  --color-moss: #5B6B55;
+  --color-sage: #71836A;
+  --color-clay: #D8C8AE;
+  --color-hairline: rgba(32, 35, 29, 0.12);
+
+  --font-display: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-editorial: 'Playfair Display', Georgia, serif;
+  --font-hero: 'Readex Pro', system-ui, -apple-system, sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #F4F1E8;
+  color: #20231D;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #F4F1E8;
+  color: #20231D;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Preserved hero typography & styling */
+.hero-section {
+  font-family: var(--font-hero);
+}
+
+.hero-title {
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+
+/* Editorial typography helpers */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle organic tactile paper feel (zero heavy blur or noisy bitmap) */
+.paper-grain {
+  background-image: radial-gradient(rgba(41, 75, 55, 0.035) 0.75px, transparent 0.75px);
+  background-size: 22px 22px;
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid #294B37;
+  outline-offset: 2px;
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
