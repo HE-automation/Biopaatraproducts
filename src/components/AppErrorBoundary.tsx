@@ -65,6 +65,9 @@ export class AppErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundar
                 <span>{SITE_BRAND.phoneDisplay}</span>
               </a>
             </div>
+            <p className="text-xs text-[#20231D]/55">
+              Call hours: {SITE_BRAND.phoneHours}
+            </p>
           </div>
         </div>
       );

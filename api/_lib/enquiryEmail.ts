@@ -31,6 +31,7 @@ export interface EmailTemplateContext {
 }
 
 const BRAND_PHONE_DISPLAY = '+91 97724 44014';
+const BRAND_PHONE_HOURS = '9:00 AM – 8:00 PM, Monday to Sunday';
 const DEFAULT_BRAND_EMAIL = 'biopaatraproducts@gmail.com';
 
 function statusStatementForWorkflow(kind: ValidatedEnquiry['workflowKind']): string {
@@ -193,7 +194,7 @@ export function buildCustomerAcknowledgementEmail(
     `Estimated Quantity: ${data.estimatedQuantity || 'To be discussed'}`,
     `Delivery City: ${data.deliveryCity || 'To be confirmed'}`,
     '',
-    `To add details or follow up, reply directly to this email (${replyMailbox}) with your reference number, or call ${BRAND_PHONE_DISPLAY}.`,
+    `To add details or follow up, reply directly to this email (${replyMailbox}) with your reference number, or call ${BRAND_PHONE_DISPLAY} (${BRAND_PHONE_HOURS}).`,
     '',
     inboxNote,
     ...(siteUrl ? ['', `Website: ${siteUrl}`] : []),
@@ -238,7 +239,7 @@ export function buildCustomerAcknowledgementEmail(
           <p style="margin:18px 0 0;font-size:13px;line-height:1.6;color:#20231D;">
             Need to add details? Reply directly to this email with your reference ID, write to
             <a href="mailto:${escapeHtml(replyMailbox)}" style="color:#294B37;text-decoration:underline;">${escapeHtml(replyMailbox)}</a>,
-            or call <span style="white-space:nowrap;">${BRAND_PHONE_DISPLAY}</span>.
+            or call <span style="white-space:nowrap;">${BRAND_PHONE_DISPLAY}</span> (${BRAND_PHONE_HOURS}).
           </p>
           ${BOTANICAL_DIVIDER_HTML}
           <p style="margin:0 0 14px;font-size:12px;line-height:1.6;color:#5B6B55;">

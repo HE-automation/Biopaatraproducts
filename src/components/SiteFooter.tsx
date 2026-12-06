@@ -41,13 +41,18 @@ export function SiteFooter() {
             </p>
 
             <div className="pt-1 flex flex-col gap-2 text-sm text-[#20231D]/82">
-              <a
-                href={SITE_BRAND.phoneHref}
-                className="group inline-flex items-center gap-2 hover:text-[#294B37] transition-all duration-200 w-fit tabular-nums hover:translate-x-1"
-              >
-                <Phone className="h-4 w-4 text-[#294B37] shrink-0 transition-transform duration-200 group-hover:scale-110" />
-                <span>{SITE_BRAND.phoneDisplay}</span>
-              </a>
+              <div className="space-y-0.5">
+                <a
+                  href={SITE_BRAND.phoneHref}
+                  className="group inline-flex items-center gap-2 hover:text-[#294B37] transition-all duration-200 w-fit tabular-nums hover:translate-x-1"
+                >
+                  <Phone className="h-4 w-4 text-[#294B37] shrink-0 transition-transform duration-200 group-hover:scale-110" />
+                  <span>{SITE_BRAND.phoneDisplay}</span>
+                </a>
+                <p className="pl-6 text-xs text-[#20231D]/58">
+                  Calls: {SITE_BRAND.phoneHours}
+                </p>
+              </div>
               <a
                 href={`mailto:${SITE_BRAND.email}`}
                 className="group inline-flex items-center gap-2 hover:text-[#294B37] transition-all duration-200 w-fit break-all hover:translate-x-1"

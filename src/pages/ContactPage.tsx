@@ -391,13 +391,18 @@ export function ContactPage() {
                     Direct contact
                   </h3>
                   <div className="space-y-2.5 text-sm">
-                    <a
-                      href={SITE_BRAND.phoneHref}
-                      className="flex items-center gap-2.5 text-[#20231D] hover:text-[#294B37] transition-colors tabular-nums"
-                    >
-                      <Phone className="h-4 w-4 text-[#294B37] shrink-0" />
-                      <span>{SITE_BRAND.phoneDisplay}</span>
-                    </a>
+                    <div className="space-y-0.5">
+                      <a
+                        href={SITE_BRAND.phoneHref}
+                        className="flex items-center gap-2.5 text-[#20231D] hover:text-[#294B37] transition-colors tabular-nums"
+                      >
+                        <Phone className="h-4 w-4 text-[#294B37] shrink-0" />
+                        <span>{SITE_BRAND.phoneDisplay}</span>
+                      </a>
+                      <p className="pl-6.5 text-xs text-[#20231D]/62">
+                        Calls: {SITE_BRAND.phoneHours}
+                      </p>
+                    </div>
                     <a
                       href={`mailto:${SITE_BRAND.email}`}
                       className="flex items-center gap-2.5 text-[#20231D] hover:text-[#294B37] transition-colors break-all"
@@ -412,7 +417,7 @@ export function ContactPage() {
                   <span className="font-medium text-[#20231D] tabular-nums">
                     {SITE_BRAND.phoneDisplay}
                   </span>{' '}
-                  or write directly to{' '}
+                  ({SITE_BRAND.phoneHours}) or write directly to{' '}
                   <span className="font-medium text-[#20231D]">{SITE_BRAND.email}</span>.
                 </p>
               </div>

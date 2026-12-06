@@ -51,6 +51,7 @@ export const SITE_BRAND = {
   email: 'biopaatraproducts@gmail.com',
   phoneDisplay: '+91 97724 44014',
   phoneHref: 'tel:+919772444014',
+  phoneHours: '9:00 AM – 8:00 PM · Monday to Sunday',
   editorialTableImage: editorialTableImg,
   editorialTableAlt:
     'Round bowls and rectangular food containers with matching lids neatly stacked on a warm travertine counter',
